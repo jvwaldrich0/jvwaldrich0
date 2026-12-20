@@ -7,6 +7,8 @@
 [![Matrix](https://img.shields.io/badge/Matrix-000000?style=for-the-badge&logo=matrix&logoColor=white)](https://matrix.to/#/@yourusername:matrix.org)
 -->
 
+### 🛠️ Projects
+- **[plasma-x11-autoscale](https://github.com/jvwaldrich0/plasma-x11-autoscale)**: per-monitor scaling for KDE Plasma on X11. Laptop at 100%, 4K at 125%, switching automatically when you plug or unplug the external display.
 
 ---
 
