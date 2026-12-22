@@ -9,6 +9,7 @@
 
 ### 🛠️ Projects
 - **[plasma-x11-autoscale](https://github.com/jvwaldrich0/plasma-x11-autoscale)**: per-monitor scaling for KDE Plasma on X11. Laptop at 100%, 4K at 125%, switching automatically when you plug or unplug the external display.
+- **[plasmoid-usage-for-claude](https://github.com/jvwaldrich0/plasmoid-usage-for-claude)**: KDE Plasma 6 widget that shows how much of your Claude Code limits you have used, for every account at once. 11 charts, alerts and 41 languages, on Wayland and X11.
 
 ---
 
