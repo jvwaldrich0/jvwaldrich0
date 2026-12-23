@@ -63,6 +63,16 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-shot"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-shot/HEAD/docs/demo.webp" alt="An area of the screen boxed, pointed at with an arrow and a text, and a card number pixelated, in dark and light glass" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/vitro-shot">vitro-shot</a></h4>
+      Screenshots in the same glass, with the tools and keys of Flameshot. Choose an area, draw on it, hide what is private, then copy, save or pin it.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
