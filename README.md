@@ -18,22 +18,44 @@ I'm a Senior Software Engineer at [CloudPark](https://www.cloudpark.com.br), whe
 
 ### Open source projects
 
+I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every piece is open source, and some continue projects I like.
+
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: two accounts in the panel, the popup with every limit, and the chart styles" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
-      Your Claude Code limits, live in the KDE Plasma 6 panel. It finds every account by itself and warns you before you hit a limit. 11 chart styles, 41 languages.
-      <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
+      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: a song starts, a message arrives, the panel opens and windows snap into a layout" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/dynamic-island">dynamic-island</a></h4>
+      A Dynamic Island for KDE Plasma 6. Music, alerts, calendar, search and window layouts in one spot at the top of the screen, with 29 addons around it. Started from Alnyz's code.
+      <br><br><code>QML</code> <code>C++</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/plasma-x11-autoscale"><img src="assets/plasma-x11-autoscale.svg" alt="plasma-x11-autoscale: a 4K monitor at 125% next to a laptop at 100%" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/plasma-x11-autoscale">plasma-x11-autoscale</a></h4>
-      The per-monitor scaling KDE Plasma doesn't have on X11. Laptop at 100%, 4K at 125%, switching by itself when you plug or unplug the cable.
-      <br><br><code>Bash</code> <code>udev</code> <code>xrandr</code>
+      <a href="https://github.com/jvwaldrich0/better-dock"><img src="https://raw.githubusercontent.com/jvwaldrich0/better-dock/HEAD/docs/demo.webp" alt="The dock swells around the icons as the pointer passes" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/better-dock">better-dock</a></h4>
+      A dock that swells around your apps as the pointer passes. It picks up where Latte Dock stopped and runs on both Wayland and X11.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro/HEAD/docs/dolphin-dark.webp" alt="Dolphin with a translucent glass sidebar over dark contents" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro">vitro</a></h4>
+      Dark or light glass for the whole desktop: a Qt application style built on Darkly, plus Plasma, GTK and Konsole themes to match.
+      <br><br><code>C++</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: two accounts in the panel, the popup with every limit, and the chart styles" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
+      Your Claude Code limits, live in the panel. It finds every account by itself and warns you before you hit a limit.
+      <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
     </td>
   </tr>
 </table>
+
+**More for the desktop**
+
+- **[plasma-x11-autoscale](https://github.com/jvwaldrich0/plasma-x11-autoscale)**: the per-monitor scaling Plasma doesn't have on X11. Laptop at 100%, 4K at 125%, switching by itself with the cable. `Bash`
+- **[vitro-calculator](https://github.com/jvwaldrich0/vitro-calculator)**: a glass calculator with basic, scientific, programmer and converter modes. `C++` `QML`
+- **[Safari-AirFox](https://github.com/jvwaldrich0/Safari-AirFox)**: the Safari-style Firefox theme by Syhatimer, adapted to run on Linux. `CSS`
 
 **Also built**
 
