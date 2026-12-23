@@ -62,6 +62,8 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
 - **[virtusdev](https://github.com/jvwaldrich0/virtusdev)**: a barcode scanner and a bill acceptor that don't exist. Both are emulated on Linux as USB keyboards, to test point-of-sale software without the hardware. `Rust` `GTK4`
 - **[Ecclesiam](https://ecclesiam.waldrich.lu)**: a free, non-profit app to find nearby Catholic parishes, Mass and confession times. `Django` `PostGIS` `Next.js` `React Native`
 
+**[See all projects →](PROJECTS.md)**
+
 ### Writing
 
 I write about backend, infrastructure and the engineering work behind them. **[Subscribe on Substack →](https://jvwaldrich0.substack.com/subscribe)**
