@@ -43,21 +43,31 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-connect"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-connect/HEAD/docs/demo.webp" alt="A notification answered, a text message written, a file dropped on the window, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-connect">vitro-connect</a></h4>
+      A glass window for <a href="https://kdeconnect.kde.org">KDE Connect</a>: notifications, texts, files, music and remote control of your phone.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: panel, popup and chart styles" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
       Your Claude Code limits in the Plasma panel, for every account at once, with alerts and history.
       <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/plasma-x11-autoscale"><img src="assets/projects/plasma-x11-autoscale.svg" alt="A 4K monitor at 125% next to a laptop at 100%" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/plasma-x11-autoscale">plasma-x11-autoscale</a></h4>
       Per-monitor scaling for Plasma on X11, switching by itself when you plug or unplug a display.
       <br><br><code>Bash</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/Safari-AirFox"><img src="assets/projects/safari-airfox.webp" alt="Firefox with the Safari-style theme" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
       <h4><a href="https://github.com/jvwaldrich0/Safari-AirFox">Safari-AirFox</a></h4>
       A Safari-style theme for Firefox, adapted to run on Linux. Original by <a href="https://github.com/syhatimer/Safari-AirFox">Syhatimer</a>.
       <br><br><code>CSS</code>
