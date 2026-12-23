@@ -43,7 +43,7 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-calculator"><img src="assets/vitro-calculator.webp" alt="The basic and scientific calculators in dark glass" width="100%"></a>
+      <a href="https://github.com/jvwaldrich0/vitro-calculator"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-calculator/HEAD/docs/demo.webp" alt="A result appears while typing, then the four modes in dark and light glass" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/vitro-calculator">vitro-calculator</a></h4>
       A calculator in the same glass, with basic, scientific, programmer and converter modes. It shows the result while you type.
       <br><br><code>C++</code> <code>QML</code>
