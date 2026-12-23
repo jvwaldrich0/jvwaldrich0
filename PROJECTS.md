@@ -6,53 +6,160 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
 
 ## Linux desktop
 
-| Project | What it does | Built with |
-|---|---|---|
-| **[dynamic-island](https://github.com/jvwaldrich0/dynamic-island)** | A Dynamic Island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons. Started from [Alnyz's code](https://github.com/Alnyz/dynamic-island). | QML, C++ |
-| **[better-dock](https://github.com/jvwaldrich0/better-dock)** | A dock with parabolic zoom for Wayland and X11. Based on [Latte Dock](https://invent.kde.org/plasma/latte-dock) and its [Plasma 6 port](https://github.com/CaptSilver/latte-dock-qt6). | C++, QML |
-| **[vitro](https://github.com/jvwaldrich0/vitro)** | Dark or light glass for Qt apps, with matching Plasma, GTK and Konsole themes. Built on [Darkly](https://github.com/Bali10050/Darkly). | C++ |
-| **[vitro-calculator](https://github.com/jvwaldrich0/vitro-calculator)** | A glass calculator with basic, scientific, programmer and converter modes. | C++, QML |
-| **[plasmoid-usage-for-claude](https://github.com/jvwaldrich0/plasmoid-usage-for-claude)** | Your Claude Code limits in the Plasma panel, for every account at once, with alerts and history. | QML, JavaScript, Python |
-| **[plasma-x11-autoscale](https://github.com/jvwaldrich0/plasma-x11-autoscale)** | Per-monitor scaling for Plasma on X11, switching by itself when you plug or unplug a display. | Bash |
-| **[Safari-AirFox](https://github.com/jvwaldrich0/Safari-AirFox)** | A Safari-style theme for Firefox, adapted to run on Linux. Original by [Syhatimer](https://github.com/syhatimer/Safari-AirFox). | CSS |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel and window layouts" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/dynamic-island">dynamic-island</a></h4>
+      A Dynamic Island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons. Started from <a href="https://github.com/Alnyz/dynamic-island">Alnyz's code</a>.
+      <br><br><code>QML</code> <code>C++</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/better-dock"><img src="https://raw.githubusercontent.com/jvwaldrich0/better-dock/HEAD/docs/demo.webp" alt="The dock swelling around the icons under the pointer" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/better-dock">better-dock</a></h4>
+      A dock with parabolic zoom for Wayland and X11. Based on <a href="https://invent.kde.org/plasma/latte-dock">Latte Dock</a> and its <a href="https://github.com/CaptSilver/latte-dock-qt6">Plasma 6 port</a>.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro/HEAD/docs/dolphin-dark.webp" alt="Dolphin with a glass sidebar" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro">vitro</a></h4>
+      Dark or light glass for Qt apps, with matching Plasma, GTK and Konsole themes. Built on <a href="https://github.com/Bali10050/Darkly">Darkly</a>.
+      <br><br><code>C++</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-calculator"><img src="assets/projects/vitro-calculator.webp" alt="The basic and scientific calculators in dark glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-calculator">vitro-calculator</a></h4>
+      A glass calculator with basic, scientific, programmer and converter modes.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: panel, popup and chart styles" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
+      Your Claude Code limits in the Plasma panel, for every account at once, with alerts and history.
+      <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/plasma-x11-autoscale"><img src="assets/projects/plasma-x11-autoscale.svg" alt="A 4K monitor at 125% next to a laptop at 100%" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/plasma-x11-autoscale">plasma-x11-autoscale</a></h4>
+      Per-monitor scaling for Plasma on X11, switching by itself when you plug or unplug a display.
+      <br><br><code>Bash</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/Safari-AirFox"><img src="assets/projects/safari-airfox.webp" alt="Firefox with the Safari-style theme" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/Safari-AirFox">Safari-AirFox</a></h4>
+      A Safari-style theme for Firefox, adapted to run on Linux. Original by <a href="https://github.com/syhatimer/Safari-AirFox">Syhatimer</a>.
+      <br><br><code>CSS</code>
+    </td>
+  </tr>
+</table>
 
 ## Apps and tools
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://ecclesiam.waldrich.lu"><img src="assets/projects/ecclesiam.webp" alt="The Ecclesiam home page, with nearby parishes on a phone" width="100%"></a>
+      <h4><a href="https://ecclesiam.waldrich.lu">Ecclesiam</a></h4>
+      A free, non-profit app to find nearby Catholic parishes, Mass and confession times.
+      <br><br><code>Django</code> <code>PostGIS</code> <code>Next.js</code> <code>React Native</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/virtusdev"><img src="assets/projects/virtusdev.webp" alt="The virtusdev window, with the virtual device and the barcode field" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/virtusdev">virtusdev</a></h4>
+      A barcode scanner and a bill acceptor emulated as USB keyboards, to test point-of-sale software without the hardware.
+      <br><br><code>Rust</code> <code>GTK4</code>
+    </td>
+  </tr>
+</table>
+
 | Project | What it does | Built with |
 |---|---|---|
-| **[Ecclesiam](https://ecclesiam.waldrich.lu)** | A free, non-profit app to find nearby Catholic parishes, Mass and confession times. | Django, PostGIS, Next.js, React Native |
 | **[Nexfi](https://waldrich.lu/en/work/nexfi)** | Personal and family finance in any currency, made to be self-hosted. In development, private repository. | Django, React, PostgreSQL |
-| **[virtusdev](https://github.com/jvwaldrich0/virtusdev)** | A barcode scanner and a bill acceptor emulated as USB keyboards, to test point-of-sale software without the hardware. | Rust, GTK4 |
 | **[NBA Basketball Prediction](https://github.com/Pibaska/nba-basketball-prediction)** | Final-year thesis with three classmates: a genetic algorithm that predicts the winner of an NBA first quarter. | Python |
 
 ## Contributions and forks
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/claude-better-usage-mod"><img src="assets/projects/claude-better-usage-mod.webp" alt="The usage band with 5-hour, weekly and context usage" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/claude-better-usage-mod">claude-better-usage-mod</a></h4>
+      A simpler layout and softer limit colors for <a href="https://github.com/4anti/claude-better-usage-mod">4anti's usage band</a> for Claude Code.
+    </td>
+  </tr>
+</table>
 
 | Project | What I did |
 |---|---|
 | **[PyNFe](https://github.com/cloudpark/PyNFe/pull/1)**, **[PyNFSe](https://github.com/cloudpark/PyNFSe/pull/1)**, **[PyTrustNFe](https://github.com/cloudpark/PyTrustNFe/pull/1)** | Support for Brazil's alphanumeric company numbers (CNPJ) in CloudPark's versions of these invoicing libraries. |
 | **[latte-dock-qt6](https://github.com/jvwaldrich0/latte-dock-qt6)** | X11 window management brought back to the Plasma 6 port of Latte Dock. It led to better-dock. |
-| **[claude-better-usage-mod](https://github.com/jvwaldrich0/claude-better-usage-mod)** | A simpler layout and softer limit colors for [4anti's usage band](https://github.com/4anti/claude-better-usage-mod) for Claude Code. |
 
 ## Small scripts
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/html-href-lookup"><img src="assets/projects/html-href-lookup.webp" alt="Terminal output with each link and its IP address" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/html-href-lookup">html-href-lookup</a></h4>
+      Extracts the links from a page and runs a DNS lookup on each one.
+      <br><br><code>Bash</code>
+    </td>
+  </tr>
+</table>
 
 | Project | What it does | Built with |
 |---|---|---|
 | **[auto-light-dark-script](https://github.com/jvwaldrich0/auto-light-dark-script)** | Switches KDE Plasma 5 between light and dark themes along with the night light. | Shell |
-| **[html-href-lookup](https://github.com/jvwaldrich0/html-href-lookup)** | Extracts the links from a page and runs a DNS lookup on each one. | Bash |
 | **[PCAP-Network-Analyser](https://github.com/jvwaldrich0/PCAP-Network-Analyser)** | Lists the IP addresses in a network capture. A security course exercise. | Bash |
 | **[file-organizer-script-linux-py](https://github.com/jvwaldrich0/file-organizer-script-linux-py)** | Moves downloaded files into the right folders. | Python |
 | **[csv-creator_api-basketball](https://github.com/jvwaldrich0/csv-creator_api-basketball)** | Turns results from a basketball API into CSV files. | Python |
 
 ## Where I started
 
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/cyberzone-project-tcc-entra21"><img src="assets/projects/cyberzone.webp" alt="The Cyberzone home page, with its courses" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/cyberzone-project-tcc-entra21">Cyberzone</a></h4>
+      A site to learn and teach IT, the final project of the Entra21 course.
+      <br><br><code>Django</code> <code>JavaScript</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/front-end-serasa-test-2021-js"><img src="assets/projects/serasa-test.webp" alt="The five test scenarios passing" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/front-end-serasa-test-2021-js">front-end-serasa-test-2021-js</a></h4>
+      A front-end hiring test for Serasa, 2021.
+      <br><br><code>JavaScript</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/matrisys-portifolio-website"><img src="assets/projects/matrisys.webp" alt="The Matrisys home page" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/matrisys-portifolio-website">matrisys-portifolio-website</a></h4>
+      The website of Matrisys.
+      <br><br><code>HTML</code>
+    </td>
+  </tr>
+</table>
+
 | Project | What it is | Built with |
 |---|---|---|
-| **[Cyberzone](https://github.com/jvwaldrich0/cyberzone-project-tcc-entra21)** | A site to learn and teach IT, the final project of the Entra21 course. | Django, JavaScript |
 | **[aulas_entra21_material](https://github.com/jvwaldrich0/aulas_entra21_material)** | My exercises from the Entra21 course, 2020. | Python |
 | **[cadastro-entra21-atividade](https://github.com/jvwaldrich0/cadastro-entra21-atividade)** | A registration program that keeps its data in spreadsheets. | Python |
 | **[contagem-de-datas-script-py](https://github.com/jvwaldrich0/contagem-de-datas-script-py)** | A date-counting exercise. | Python |
 | **[tic-tac-toe-game-portuguese](https://github.com/jvwaldrich0/tic-tac-toe-game-portuguese)** | Tic-tac-toe in Portuguese. | Python |
-| **[front-end-serasa-test-2021-js](https://github.com/jvwaldrich0/front-end-serasa-test-2021-js)** | A front-end hiring test for Serasa, 2021. | JavaScript |
-| **[matrisys-portifolio-website](https://github.com/jvwaldrich0/matrisys-portifolio-website)** | The website of Matrisys. | HTML |
 | **[jvwaldrich0-website](https://github.com/jvwaldrich0/jvwaldrich0-website)** | An early version of my personal website. | CSS |
 | **[neetcode-submissions](https://github.com/jvwaldrich0/neetcode-submissions-2tv2kfgn)** | My solutions to NeetCode problems. | Python |
