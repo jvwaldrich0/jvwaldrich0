@@ -43,10 +43,10 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: two accounts in the panel, the popup with every limit, and the chart styles" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
-      Your Claude Code limits, live in the panel. It finds every account by itself and warns you before you hit a limit.
-      <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
+      <a href="https://github.com/jvwaldrich0/vitro-calculator"><img src="assets/vitro-calculator.webp" alt="The basic and scientific calculators in dark glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-calculator">vitro-calculator</a></h4>
+      A calculator in the same glass, with basic, scientific, programmer and converter modes. It shows the result while you type.
+      <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
 </table>
@@ -54,7 +54,7 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
 **More for the desktop**
 
 - **[plasma-x11-autoscale](https://github.com/jvwaldrich0/plasma-x11-autoscale)**: the per-monitor scaling Plasma doesn't have on X11. Laptop at 100%, 4K at 125%, switching by itself with the cable. `Bash`
-- **[vitro-calculator](https://github.com/jvwaldrich0/vitro-calculator)**: a glass calculator with basic, scientific, programmer and converter modes. `C++` `QML`
+- **[plasmoid-usage-for-claude](https://github.com/jvwaldrich0/plasmoid-usage-for-claude)**: your Claude Code limits, live in the panel, for every account at once. `QML` `JavaScript` `Python`
 - **[Safari-AirFox](https://github.com/jvwaldrich0/Safari-AirFox)**: the Safari-style Firefox theme by Syhatimer, adapted to run on Linux. `CSS`
 
 **Also built**
