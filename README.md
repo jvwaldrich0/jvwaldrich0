@@ -49,6 +49,16 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-disks"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-disks/HEAD/docs/demo.webp" alt="A partition resized by dragging, a new one created and applied, an encrypted one unlocked, in dark and light glass" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/vitro-disks">vitro-disks</a></h4>
+      A partition manager in the same glass, with the engine of GParted. Create, resize, move and copy partitions, and see the disk as it will be before anything is applied.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
