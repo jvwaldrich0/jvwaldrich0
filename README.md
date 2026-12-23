@@ -23,9 +23,9 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: a song starts, a message arrives, the panel opens and windows snap into a layout" width="100%"></a>
+      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel, search with Claude, addons, window layouts and the top bar" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/dynamic-island">dynamic-island</a></h4>
-      A Dynamic Island for KDE Plasma 6. Music, alerts, calendar, search and window layouts in one spot at the top of the screen, with 29 addons around it. Started from Alnyz's code.
+      A Dynamic Island for KDE Plasma 6. Music, alerts, calendar, search and window layouts in one spot at the top of the screen, with 29 addons around it and a top bar for maximized windows. Started from Alnyz's code.
       <br><br><code>QML</code> <code>C++</code>
     </td>
     <td width="50%" valign="top">

@@ -9,9 +9,9 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel and window layouts" width="100%"></a>
+      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel, search with Claude, addons, window layouts and the top bar" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/dynamic-island">dynamic-island</a></h4>
-      A Dynamic Island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons. Started from <a href="https://github.com/Alnyz/dynamic-island">Alnyz's code</a>.
+      A Dynamic Island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons and a top bar for maximized windows. Started from <a href="https://github.com/Alnyz/dynamic-island">Alnyz's code</a>.
       <br><br><code>QML</code> <code>C++</code>
     </td>
     <td width="50%" valign="top">
