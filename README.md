@@ -101,6 +101,16 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-markdown"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/dark.webp" alt="A guide in dark glass with its contents at the side, a warning and a table, and the same guide in light glass" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/vitro-markdown">vitro-markdown</a></h4>
+      A Markdown reader in the same glass. A document can't run anything, call home or open a link by itself, and 50 MB open in half a second.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
