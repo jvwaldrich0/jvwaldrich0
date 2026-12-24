@@ -66,10 +66,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/vitro-shot"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-shot/HEAD/docs/demo.webp" alt="An area of the screen boxed, pointed at with an arrow and a text, and a card number pixelated, in dark and light glass" width="100%"></a>
-    </td>
-    <td width="50%" valign="middle">
       <h4><a href="https://github.com/jvwaldrich0/vitro-shot">vitro-shot</a></h4>
       Screenshots in the same glass, with the tools and keys of Flameshot. Choose an area, draw on it, hide what is private, then copy, save or pin it.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-keepass"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-keepass/HEAD/docs/demo.webp" alt="A vault unlocked, an entry found by typing, its password copied and cleared from the clipboard, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-keepass">vitro-keepass</a></h4>
+      A password manager in the same glass, with the engine of KeePassXC. It opens the same vaults, gives one-time codes, and clears the clipboard after a copy.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
