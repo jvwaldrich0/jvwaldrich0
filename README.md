@@ -140,6 +140,12 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       What the computer and its services say, in the same glass. Millions of lines scroll without a wait, and a service that fails tells you once, one click from its log.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-cleaner"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/dark.webp" alt="What takes the room on a disk in dark glass, and the cleaning in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-cleaner">vitro-cleaner</a></h4>
+      What takes the room on the disk, and a careful cleaning, in the same glass. You see every item and its size first, nothing is ticked for you, and caches can be put back.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
 </table>
 

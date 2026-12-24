@@ -126,6 +126,12 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
       A glass log viewer for the systemd journal: search, live view, export, and one notice when a service fails.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-cleaner"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/dark.webp" alt="What takes the room on a disk in dark glass, and the cleaning in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-cleaner">vitro-cleaner</a></h4>
+      What takes the room on the disk as a glass chart, and a careful cleaning: every item is shown first, and nothing is ticked for you.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
