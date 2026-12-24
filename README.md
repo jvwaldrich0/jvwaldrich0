@@ -126,6 +126,12 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       Your calendars in the same glass, in step with Google Calendar and CalDAV. Your tasks sit beside the events, it works offline, and never drops a change silently.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-contacts"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-contacts/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-contacts/HEAD/docs/dark.webp" alt="A contact in dark glass, and the next birthdays in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-contacts">vitro-contacts</a></h4>
+      The people you know in the same glass, in step with Google Contacts and CardDAV. Repeated contacts are merged only when you say so, and nothing you had gets lost.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
 </table>
 
