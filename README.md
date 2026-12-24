@@ -80,10 +80,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/vitro-monitor"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-monitor/HEAD/docs/demo.webp" alt="The processor gets busy, the app behind it is found and ended, and the graph falls, in dark and light glass" width="100%"></a>
-    </td>
-    <td width="50%" valign="middle">
       <h4><a href="https://github.com/jvwaldrich0/vitro-monitor">vitro-monitor</a></h4>
       A system monitor in the same glass. See what keeps the computer busy, by app or by process, and end it. It stops measuring when nobody is looking.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-images"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-images/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-images/HEAD/docs/dark.webp" alt="Photos in dark glass, with the rest of the folder below and the camera data beside, and the folder as a grid in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-images">vitro-images</a></h4>
+      An image viewer in the same glass. The next picture is ready before you ask, zoom goes where you point, and the original never changes without a question.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
