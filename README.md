@@ -133,6 +133,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-logs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/dark.webp" alt="The log of a computer in dark glass, and in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-logs">vitro-logs</a></h4>
+      What the computer and its services say, in the same glass. Millions of lines scroll without a wait, and a service that fails tells you once, one click from its log.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**

@@ -121,6 +121,14 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-logs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/dark.webp" alt="The log of a computer in dark glass, and in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-logs">vitro-logs</a></h4>
+      A glass log viewer for the systemd journal: search, live view, export, and one notice when a service fails.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: panel, popup and chart styles" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
       Your Claude Code limits in the Plasma panel, for every account at once, with alerts and history.
