@@ -147,6 +147,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-convert"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/dark.webp" alt="Pictures turned into WebP and a video at work in dark glass, and files ready to be converted in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-convert">vitro-convert</a></h4>
+      Pictures, videos, sound, PDF and documents into another format, in the same glass. The original stays, the window says what gets lost, and each engine is shut in.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
