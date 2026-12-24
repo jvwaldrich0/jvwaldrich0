@@ -108,10 +108,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/vitro-archive"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/dark.webp" alt="The files of an archive in dark glass, and the question where to extract it in light glass" width="100%"></picture></a>
-    </td>
-    <td width="50%" valign="middle">
       <h4><a href="https://github.com/jvwaldrich0/vitro-archive">vitro-archive</a></h4>
       An archive manager in the same glass. Nothing is replaced without asking, nothing is left half written, and no archive can put a file outside the folder you chose.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-clock"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-clock/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-clock/HEAD/docs/dark.webp" alt="The alarms of the week in dark glass, and timers running in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-clock">vitro-clock</a></h4>
+      Alarms, timers, a stopwatch and the world clock in the same glass. An alarm rings with the window closed, and can wake the computer from sleep.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
