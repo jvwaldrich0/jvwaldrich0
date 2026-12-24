@@ -154,6 +154,12 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       Pictures, videos, sound, PDF and documents into another format, in the same glass. The original stays, the window says what gets lost, and each engine is shut in.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-store"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/dark.webp" alt="The page of a painting app in dark glass, and all that an update will change in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-store">vitro-store</a></h4>
+      Apps, packages, Flatpaks, firmware and updates for Arch Linux, in the same glass. Everything that will change is shown first, and what started ends well even when the window closes.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
 </table>
 
