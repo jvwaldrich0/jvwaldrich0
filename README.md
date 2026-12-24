@@ -91,6 +91,16 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-notepad"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/dark.webp" alt="A Python file in dark glass with every match of a search marked, and a letter in light glass" width="100%"></picture></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/vitro-notepad">vitro-notepad</a></h4>
+      A text editor in the same glass. What you write is kept while you write it, files are saved byte for byte as they were, and 100 MB open without a pause.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
