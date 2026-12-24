@@ -94,20 +94,24 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/vitro-notepad"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/dark.webp" alt="A Python file in dark glass with every match of a search marked, and a letter in light glass" width="100%"></picture></a>
-    </td>
-    <td width="50%" valign="middle">
       <h4><a href="https://github.com/jvwaldrich0/vitro-notepad">vitro-notepad</a></h4>
       A text editor in the same glass. What you write is kept while you write it, files are saved byte for byte as they were, and 100 MB open without a pause.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-markdown"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/dark.webp" alt="A guide in dark glass with its contents at the side, a warning and a table, and the same guide in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-markdown">vitro-markdown</a></h4>
+      A Markdown reader in the same glass. A document can't run anything, call home or open a link by itself, and 50 MB open in half a second.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-markdown"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/dark.webp" alt="A guide in dark glass with its contents at the side, a warning and a table, and the same guide in light glass" width="100%"></picture></a>
+      <a href="https://github.com/jvwaldrich0/vitro-archive"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/dark.webp" alt="The files of an archive in dark glass, and the question where to extract it in light glass" width="100%"></picture></a>
     </td>
     <td width="50%" valign="middle">
-      <h4><a href="https://github.com/jvwaldrich0/vitro-markdown">vitro-markdown</a></h4>
-      A Markdown reader in the same glass. A document can't run anything, call home or open a link by itself, and 50 MB open in half a second.
+      <h4><a href="https://github.com/jvwaldrich0/vitro-archive">vitro-archive</a></h4>
+      An archive manager in the same glass. Nothing is replaced without asking, nothing is left half written, and no archive can put a file outside the folder you chose.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
