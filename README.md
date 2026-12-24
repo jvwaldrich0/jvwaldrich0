@@ -77,6 +77,16 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-monitor"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-monitor/HEAD/docs/demo.webp" alt="The processor gets busy, the app behind it is found and ended, and the graph falls, in dark and light glass" width="100%"></a>
+    </td>
+    <td width="50%" valign="middle">
+      <h4><a href="https://github.com/jvwaldrich0/vitro-monitor">vitro-monitor</a></h4>
+      A system monitor in the same glass. See what keeps the computer busy, by app or by process, and end it. It stops measuring when nobody is looking.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
