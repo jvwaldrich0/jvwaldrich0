@@ -168,6 +168,12 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       Encrypted backups that make themselves, in the same glass. Getting files back is the point: you see what would change first, and what was there is kept.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-network"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-network/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-network/HEAD/docs/dark.webp" alt="The traffic of each program in dark glass, and the devices of a home network in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-network">vitro-network</a></h4>
+      Which programs use the network, which ports are open, and who else is there. Without root, and it only asks the network when you press the button.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
 </table>
 
