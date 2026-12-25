@@ -175,6 +175,14 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-games"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-games/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-games/HEAD/docs/dark.webp" alt="A grid of invented games with their covers and the details of one, in dark glass, and the same games as a list in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-games">vitro-games</a></h4>
+      Your games from Steam, Heroic, Lutris and Bottles in one window. It counts the time, holds the notices while you play, and then uses nothing.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
 </table>
 
 **More for the desktop**
