@@ -135,19 +135,39 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-convert"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/dark.webp" alt="Pictures turned into WebP and a video at work in dark glass, and files ready to be converted in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-convert">vitro-convert</a></h4>
+      A glass file converter for pictures, videos, sound, PDF and documents: the original stays, and the window says what gets lost.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-store"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/dark.webp" alt="The page of a painting app in dark glass, and all that an update will change in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-store">vitro-store</a></h4>
+      Apps, packages, Flatpaks, firmware and updates for Arch Linux in glass, with everything that will change shown first.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-backup"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-backup/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-backup/HEAD/docs/dark.webp" alt="The state of the backups in dark glass, and a folder to restore in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-backup">vitro-backup</a></h4>
+      Encrypted backups of your home folder in glass, and restoring that shows first what it will change.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude"><img src="https://raw.githubusercontent.com/jvwaldrich0/plasmoid-usage-for-claude/HEAD/docs/demo.webp" alt="Tour of the widget: panel, popup and chart styles" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/plasmoid-usage-for-claude">plasmoid-usage-for-claude</a></h4>
       Your Claude Code limits in the Plasma panel, for every account at once, with alerts and history.
       <br><br><code>QML</code> <code>JavaScript</code> <code>Python</code>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/plasma-x11-autoscale"><img src="assets/projects/plasma-x11-autoscale.svg" alt="A 4K monitor at 125% next to a laptop at 100%" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/plasma-x11-autoscale">plasma-x11-autoscale</a></h4>
       Per-monitor scaling for Plasma on X11, switching by itself when you plug or unplug a display.
       <br><br><code>Bash</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/jvwaldrich0/Safari-AirFox"><img src="assets/projects/safari-airfox.webp" alt="Firefox with the Safari-style theme" width="100%"></a>
       <h4><a href="https://github.com/jvwaldrich0/Safari-AirFox">Safari-AirFox</a></h4>
