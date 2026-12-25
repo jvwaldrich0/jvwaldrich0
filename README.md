@@ -182,6 +182,12 @@ I'm rebuilding my Linux desktop piece by piece, mostly for KDE Plasma 6. Every p
       Your games from Steam, Heroic, Lutris and Bottles in one window. It counts the time, holds the notices while you play, and then uses nothing.
       <br><br><code>C++</code> <code>QML</code>
     </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/jvwaldrich0/vitro-firewall"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-firewall/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-firewall/HEAD/docs/dark.webp" alt="A firewall that is on and the network it is for, in dark glass, and the programs that can be reached or are kept out, in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/vitro-firewall">vitro-firewall</a></h4>
+      Who in the network gets to your computer. Every change is on trial for 20 seconds and goes back by itself, so you can't lock yourself out.
+      <br><br><code>C++</code> <code>QML</code>
+    </td>
   </tr>
 </table>
 
