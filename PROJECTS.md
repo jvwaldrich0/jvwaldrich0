@@ -9,14 +9,14 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/dynamic-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/dynamic-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel, search with Claude, addons, window layouts and the top bar" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/dynamic-island">dynamic-island</a></h4>
-      A Dynamic Island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons and a top bar for maximized windows. Started from <a href="https://github.com/Alnyz/dynamic-island">Alnyz's code</a>.
+      <a href="https://github.com/jvwaldrich0/waldrich-island"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-island/HEAD/docs/demo.webp" alt="The island at the top of the screen: music, a message, the panel, search with Claude, addons, window layouts and the top bar" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-island">waldrich-island</a></h4>
+      An island for KDE Plasma 6: music, alerts, calendar, search and window layouts at the top of the screen, with 29 addons and a top bar for maximized windows. Started from <a href="https://github.com/Alnyz/dynamic-island">Alnyz's code</a>.
       <br><br><code>QML</code> <code>C++</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/better-dock"><img src="https://raw.githubusercontent.com/jvwaldrich0/better-dock/HEAD/docs/demo.webp" alt="The dock swelling around the icons under the pointer" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/better-dock">better-dock</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-dock"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-dock/HEAD/docs/demo.webp" alt="The dock swelling around the icons under the pointer" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-dock">waldrich-dock</a></h4>
       A dock with parabolic zoom for Wayland and X11. Based on <a href="https://invent.kde.org/plasma/latte-dock">Latte Dock</a> and its <a href="https://github.com/CaptSilver/latte-dock-qt6">Plasma 6 port</a>.
       <br><br><code>C++</code> <code>QML</code>
     </td>
@@ -29,148 +29,148 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
       <br><br><code>C++</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-calculator"><img src="assets/projects/vitro-calculator.webp" alt="The basic and scientific calculators in dark glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-calculator">vitro-calculator</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-calculator"><img src="assets/projects/waldrich-calculator.webp" alt="The basic and scientific calculators in dark glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-calculator">waldrich-calculator</a></h4>
       A glass calculator with basic, scientific, programmer and converter modes.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-disks"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-disks/HEAD/docs/demo.webp" alt="A partition resized by dragging, a new one created and applied, an encrypted one unlocked, in dark and light glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-disks">vitro-disks</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-disks"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-disks/HEAD/docs/demo.webp" alt="A partition resized by dragging, a new one created and applied, an encrypted one unlocked, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-disks">waldrich-disks</a></h4>
       A glass partition manager built on the engine of <a href="https://gparted.org">GParted</a>, where only the engine runs as root.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-connect"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-connect/HEAD/docs/demo.webp" alt="A notification answered, a text message written, a file dropped on the window, in dark and light glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-connect">vitro-connect</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-connect"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-connect/HEAD/docs/demo.webp" alt="A notification answered, a text message written, a file dropped on the window, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-connect">waldrich-connect</a></h4>
       A glass window for <a href="https://kdeconnect.kde.org">KDE Connect</a>: notifications, texts, files, music and remote control of your phone.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-shot"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-shot/HEAD/docs/demo.webp" alt="An area of the screen boxed, pointed at with an arrow and a text, and a card number pixelated, in dark and light glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-shot">vitro-shot</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-shot"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-shot/HEAD/docs/demo.webp" alt="An area of the screen boxed, pointed at with an arrow and a text, and a card number pixelated, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-shot">waldrich-shot</a></h4>
       A glass screenshot tool with the tools, keys and commands of <a href="https://flameshot.org">Flameshot</a>.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-keepass"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-keepass/HEAD/docs/demo.webp" alt="A vault unlocked, an entry found by typing, its password copied and cleared from the clipboard, in dark and light glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-keepass">vitro-keepass</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-keepass"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-keepass/HEAD/docs/demo.webp" alt="A vault unlocked, an entry found by typing, its password copied and cleared from the clipboard, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-keepass">waldrich-keepass</a></h4>
       A glass password manager for the vaults of <a href="https://keepassxc.org">KeePassXC</a>, built on its engine.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-monitor"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-monitor/HEAD/docs/demo.webp" alt="The processor gets busy, the app behind it is found and ended, and the graph falls, in dark and light glass" width="100%"></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-monitor">vitro-monitor</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-monitor"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-monitor/HEAD/docs/demo.webp" alt="The processor gets busy, the app behind it is found and ended, and the graph falls, in dark and light glass" width="100%"></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-monitor">waldrich-monitor</a></h4>
       A glass system monitor: live graphs, apps and processes, and a way to end them.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-images"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-images/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-images/HEAD/docs/dark.webp" alt="Photos in dark glass, with the rest of the folder below and the camera data beside, and the folder as a grid in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-images">vitro-images</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-images"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-images/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-images/HEAD/docs/dark.webp" alt="Photos in dark glass, with the rest of the folder below and the camera data beside, and the folder as a grid in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-images">waldrich-images</a></h4>
       A glass image viewer: quick, for every kind of image that KDE reads, with crop and turn.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-notepad"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-notepad/HEAD/docs/dark.webp" alt="A Python file in dark glass with every match of a search marked, and a letter in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-notepad">vitro-notepad</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-notepad"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-notepad/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-notepad/HEAD/docs/dark.webp" alt="A Python file in dark glass with every match of a search marked, and a letter in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-notepad">waldrich-notepad</a></h4>
       A glass text editor that never loses text: tabs, search, code in color, every encoding, and big files.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-markdown"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-markdown/HEAD/docs/dark.webp" alt="A guide in dark glass with its contents at the side, a warning and a table, and the same guide in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-markdown">vitro-markdown</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-markdown"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-markdown/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-markdown/HEAD/docs/dark.webp" alt="A guide in dark glass with its contents at the side, a warning and a table, and the same guide in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-markdown">waldrich-markdown</a></h4>
       A glass reader for Markdown: tables, callouts, notes with [[links]], colored code, and nothing opened behind your back.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-archive"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-archive/HEAD/docs/dark.webp" alt="The files of an archive in dark glass, and the question where to extract it in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-archive">vitro-archive</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-archive"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-archive/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-archive/HEAD/docs/dark.webp" alt="The files of an archive in dark glass, and the question where to extract it in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-archive">waldrich-archive</a></h4>
       A glass archive manager: zip, 7z, tar and more, that never writes over a file or outside the folder you chose.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-clock"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-clock/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-clock/HEAD/docs/dark.webp" alt="The alarms of the week in dark glass, and timers running in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-clock">vitro-clock</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-clock"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-clock/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-clock/HEAD/docs/dark.webp" alt="The alarms of the week in dark glass, and timers running in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-clock">waldrich-clock</a></h4>
       A glass clock: alarms, timers, a stopwatch and the world clock, that ring with the window closed.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-calendar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-calendar/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-calendar/HEAD/docs/dark.webp" alt="A month in dark glass, and a week in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-calendar">vitro-calendar</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-calendar"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-calendar/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-calendar/HEAD/docs/dark.webp" alt="A month in dark glass, and a week in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-calendar">waldrich-calendar</a></h4>
       A glass calendar: month, week, day and agenda, in step with Google Calendar and CalDAV, that also works offline.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-contacts"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-contacts/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-contacts/HEAD/docs/dark.webp" alt="A contact in dark glass, and the next birthdays in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-contacts">vitro-contacts</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-contacts"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-contacts/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-contacts/HEAD/docs/dark.webp" alt="A contact in dark glass, and the next birthdays in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-contacts">waldrich-contacts</a></h4>
       A glass address book: search, birthdays and safe merging, in step with Google Contacts and CardDAV, that also works offline.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-logs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-logs/HEAD/docs/dark.webp" alt="The log of a computer in dark glass, and in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-logs">vitro-logs</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-logs"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-logs/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-logs/HEAD/docs/dark.webp" alt="The log of a computer in dark glass, and in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-logs">waldrich-logs</a></h4>
       A glass log viewer for the systemd journal: search, live view, export, and one notice when a service fails.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-cleaner"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-cleaner/HEAD/docs/dark.webp" alt="What takes the room on a disk in dark glass, and the cleaning in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-cleaner">vitro-cleaner</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-cleaner"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-cleaner/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-cleaner/HEAD/docs/dark.webp" alt="What takes the room on a disk in dark glass, and the cleaning in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-cleaner">waldrich-cleaner</a></h4>
       What takes the room on the disk as a glass chart, and a careful cleaning: every item is shown first, and nothing is ticked for you.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-convert"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-convert/HEAD/docs/dark.webp" alt="Pictures turned into WebP and a video at work in dark glass, and files ready to be converted in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-convert">vitro-convert</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-convert"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-convert/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-convert/HEAD/docs/dark.webp" alt="Pictures turned into WebP and a video at work in dark glass, and files ready to be converted in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-convert">waldrich-convert</a></h4>
       A glass file converter for pictures, videos, sound, PDF and documents: the original stays, and the window says what gets lost.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-store"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-store/HEAD/docs/dark.webp" alt="The page of a painting app in dark glass, and all that an update will change in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-store">vitro-store</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-store"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-store/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-store/HEAD/docs/dark.webp" alt="The page of a painting app in dark glass, and all that an update will change in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-store">waldrich-store</a></h4>
       Apps, packages, Flatpaks, firmware and updates for Arch Linux in glass, with everything that will change shown first.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-backup"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-backup/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-backup/HEAD/docs/dark.webp" alt="The state of the backups in dark glass, and a folder to restore in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-backup">vitro-backup</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-backup"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-backup/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-backup/HEAD/docs/dark.webp" alt="The state of the backups in dark glass, and a folder to restore in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-backup">waldrich-backup</a></h4>
       Encrypted backups of your home folder in glass, and restoring that shows first what it will change.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-network"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-network/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-network/HEAD/docs/dark.webp" alt="The traffic of each program in dark glass, and the devices of a home network in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-network">vitro-network</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-network"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-network/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-network/HEAD/docs/dark.webp" alt="The traffic of each program in dark glass, and the devices of a home network in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-network">waldrich-network</a></h4>
       Traffic by program, open ports, the devices of your own network and the quality of the connection in glass, without root.
       <br><br><code>C++</code> <code>QML</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-games"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-games/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-games/HEAD/docs/dark.webp" alt="A grid of invented games with their covers and the details of one, in dark glass, and the same games as a list in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-games">vitro-games</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-games"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-games/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-games/HEAD/docs/dark.webp" alt="A grid of invented games with their covers and the details of one, in dark glass, and the same games as a list in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-games">waldrich-games</a></h4>
       Games from every launcher in one glass library, with their time and size, for the keyboard or a controller, and quiet while you play.
       <br><br><code>C++</code> <code>QML</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/jvwaldrich0/vitro-firewall"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/vitro-firewall/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/vitro-firewall/HEAD/docs/dark.webp" alt="A firewall that is on and the network it is for, in dark glass, and the programs that can be reached or are kept out, in light glass" width="100%"></picture></a>
-      <h4><a href="https://github.com/jvwaldrich0/vitro-firewall">vitro-firewall</a></h4>
+      <a href="https://github.com/jvwaldrich0/waldrich-firewall"><picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jvwaldrich0/waldrich-firewall/HEAD/docs/light.webp"><img src="https://raw.githubusercontent.com/jvwaldrich0/waldrich-firewall/HEAD/docs/dark.webp" alt="A firewall that is on and the network it is for, in dark glass, and the programs that can be reached or are kept out, in light glass" width="100%"></picture></a>
+      <h4><a href="https://github.com/jvwaldrich0/waldrich-firewall">waldrich-firewall</a></h4>
       A firewall on nftables that can't lock you out: a change goes back by itself unless you keep it. Docker and libvirt stay as they are.
       <br><br><code>C++</code> <code>QML</code>
     </td>
@@ -240,7 +240,7 @@ Everything I've built or worked on in public. Back to [my profile](https://githu
 | Project | What I did |
 |---|---|
 | **[PyNFe](https://github.com/cloudpark/PyNFe/pull/1)**, **[PyNFSe](https://github.com/cloudpark/PyNFSe/pull/1)**, **[PyTrustNFe](https://github.com/cloudpark/PyTrustNFe/pull/1)** | Support for Brazil's alphanumeric company numbers (CNPJ) in CloudPark's versions of these invoicing libraries. |
-| **[latte-dock-qt6](https://github.com/jvwaldrich0/latte-dock-qt6)** | X11 window management brought back to the Plasma 6 port of Latte Dock. It led to better-dock. |
+| **[latte-dock-qt6](https://github.com/jvwaldrich0/latte-dock-qt6)** | X11 window management brought back to the Plasma 6 port of Latte Dock. It led to waldrich-dock. |
 
 ## Small scripts
 
